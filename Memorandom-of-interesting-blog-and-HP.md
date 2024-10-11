@@ -1,7 +1,13 @@
 Welcome to my storage of interest!
 
-##
+## その他
 [aiueo](https://qiita.com/yokawasa/items/05913df60aea07395903#%E3%81%8A%E3%82%8F%E3%82%8A%E3%81%AB)
+[クラウドエンジニア向け_無償公開されている講義資料リンク集](https://qiita.com/yoshiyama_hana/items/96dbe0b82ca783c86be0)
+
+## awsリソースに関する記事
+[DynamoDB JSONの型変換をboto3だけで行ってみる_夏目さん](https://dev.classmethod.jp/articles/convert-dynamodb-json-to-python-dict-by-boto3/)
+[Lambda Authorizerを組み込む](https://qiita.com/gonbe/items/8c2deb647ea343386cae)
+
 
 ## Dockerの使い方
 [a]()
@@ -9,13 +15,15 @@ Welcome to my storage of interest!
 
 
 ## GithubActionsの使い方
-[a]()
-[a]()
+* [既存ディレクトリと同じ名前のartifactsをdownload-artifactすると失敗する](https://zenn.dev/rokki/articles/1e1cafd59722c6)
+* [GitHubのEnvironmentsことはじめ](https://zenn.dev/kenpi/articles/af6fb5b4c2675e)
+* [GitHubActionsの共通したアクションを切り出してシンプルに保つ](https://zenn.dev/stafes_blog/articles/ikkitang-a694b8afeb66f5)
 
 
 ## Athenaの使い方
-[a]()
-[a]()
+* [初心者向け_AWSAthenaの使い方](https://qiita.com/yoshiyama_hana/items/9b2f26b214de92a0f36c)
+* [Athenaでcreate tableする](https://qiita.com/yoshiyama_hana/items/3d532c7ecc5f08c0d040)
+* [Athenaのエラーメッセージの原因の解決方法のまとめ](https://qiita.com/simonritchie/items/1714c2a4038e57bfa531)
 
 
 ## Postman

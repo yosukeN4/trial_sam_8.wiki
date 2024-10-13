@@ -11,7 +11,7 @@ Welcome to my storage of interest!
 
 ## aws builders flashの興味深いサイト
 [DynamoDBで作るサーバーレスなゲーム用マイクロサービス](https://aws.amazon.com/jp/builders-flash/202205/serverless-game-achv-microservice-dynamodb/)
-[]()
+[Lambda Web Adapterウェブアプリをそのままサーバレス化](https://aws.amazon.com/jp/builders-flash/202301/lambda-web-adapter/)
 []()
 
 ## python, pythonのライブラリなど

@@ -4,6 +4,7 @@ Welcome to my storage of interest!
 [aiueo](https://qiita.com/yokawasa/items/05913df60aea07395903#%E3%81%8A%E3%82%8F%E3%82%8A%E3%81%AB)
 [クラウドエンジニア向け_無償公開されている講義資料リンク集](https://qiita.com/yoshiyama_hana/items/96dbe0b82ca783c86be0)
 [フューチャー記事、署名付きURLを利用したファイルアップロード](https://future-architect.github.io/articles/20240705a/)
+[RESTAPIを設計する際に知っておきたい基礎知識](https://serverless.co.jp/blog/6zp8gbrwmsu/)
 
 ## awsリソースに関する記事
 [DynamoDB JSONの型変換をboto3だけで行ってみる_夏目さん](https://dev.classmethod.jp/articles/convert-dynamodb-json-to-python-dict-by-boto3/)
